@@ -10,7 +10,7 @@ Trong quá trình thực tập, tôi tham gia các sự kiện để tìm hiểu
 
 Báo cáo ghi lại **5 sự kiện**, kèm bài thu hoạch và hình ảnh tham dự.
 
-### [Event 1](4.1-Event1/)
+### [Event 1](4.1-event1/)
 
 &emsp; **Tên sự kiện:** Buildrathon Kickoff: Code the Future with CMC Global
 
@@ -24,7 +24,7 @@ Buổi kickoff giới thiệu chương trình Buildrathon và có talkshow *The 
 
 ---
 
-### [Event 2](4.2-Event2/)
+### [Event 2](4.2-event2/)
 
 &emsp; **Tên sự kiện:** AWS Cloud & AI Day Hanoi - Watch Party
 
@@ -38,7 +38,7 @@ Tôi tham dự cùng các bạn trong nhóm tại TP.HCM và theo dõi các phi�
 
 ---
 
-### [Event 3](4.3-Event3/)
+### [Event 3](4.3-event3/)
 
 &emsp; **Tên sự kiện:** Fireside Chat with Dr. Werner Vogels
 
@@ -52,7 +52,7 @@ Tôi có cơ hội trực tiếp gặp và lắng nghe Dr. Werner Vogels tại v
 
 ---
 
-### [Event 4](4.4-Event4/)
+### [Event 4](4.4-event4/)
 
 &emsp; **Tên sự kiện:** FCAJ Community Day
 
@@ -66,7 +66,7 @@ Buổi sinh hoạt cộng đồng FCAJ gồm sáu phiên chia sẻ: bài học x
 
 ---
 
-### [Event 5](4.5-Event5/)
+### [Event 5](4.5-event5/)
 
 &emsp; **Tên sự kiện:** AWSxFPTU Cloud Mastery 1
 
