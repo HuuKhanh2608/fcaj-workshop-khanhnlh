@@ -7,7 +7,7 @@ pre: "<b>6. </b>"
 ---
 
 During my internship at **Amazon Web Services Viet Nam Company Limited** (First Cloud AI Journey Workforce Bootcamp) from **14/09/2026** to **14/12/2026**, I had the opportunity to learn, practice, and apply what I studied at university in a real working environment.  
-I took part in **hands-on AWS labs for Modules 01–07, three technical blogs posted to AWS Study Group, community events, and the preparation of my personal workshop**, through which I improved my skills in **AWS infrastructure (VPC, EC2, S3, and hybrid connectivity), security and IAM, data and analytics (RDS, DMS, DynamoDB, Glue, Athena, and QuickSight), and technical writing and reporting**.
+I took part in **hands-on AWS labs for Modules 01–07, three technical blogs posted to AWS Study Group, community events, and the team workshop SEAL Hackathon Management System as a Backend Developer**, through which I improved my skills in **AWS infrastructure (VPC, EC2, S3, and hybrid connectivity), security and IAM, data and analytics (RDS, DMS, DynamoDB, Glue, Athena, and QuickSight), and technical writing and reporting**.
 
 In terms of work ethic, I completed my tasks on time, followed the learning path on my own, and proactively asked my mentor and teammates for help when I ran into difficulties.
 

@@ -20,7 +20,7 @@ Chương trình thiên về tự học và chưa có một lộ trình chi tiế
 Điện toán đám mây còn khá mới so với những gì tôi học ở ngành Kỹ thuật phần mềm, nhưng rất hữu ích cho định hướng nghề nghiệp. Hiểu cách ứng dụng chạy trên hạ tầng AWS giúp tôi nhìn được toàn bộ quá trình, từ viết code đến triển khai và vận hành.
 
 **4. Cơ hội học hỏi & phát triển kỹ năng**  
-Các lab thực hành bài bản từ Module 01 đến Module 07 giúp tôi làm thật trên tài khoản AWS. Các sự kiện cho tôi cơ hội nghe người làm trong ngành chia sẻ, việc viết blog kỹ thuật rèn cho tôi kỹ năng đọc tài liệu AWS và giải thích lại cho người khác, còn việc tự chuẩn bị workshop buộc tôi phải tự thiết kế, triển khai và tính chi phí cho một giải pháp hoàn chỉnh.
+Các lab thực hành bài bản từ Module 01 đến Module 07 giúp tôi làm thật trên tài khoản AWS. Các sự kiện cho tôi cơ hội nghe người làm trong ngành chia sẻ, việc viết blog kỹ thuật rèn cho tôi kỹ năng đọc tài liệu AWS và giải thích lại cho người khác, còn việc làm workshop nhóm buộc tôi cùng các bạn thiết kế kiến trúc, triển khai và tính chi phí cho một giải pháp hoàn chỉnh.
 
 **5. Văn hóa & tinh thần đồng đội**  
 Mọi người cởi mở chia sẻ kiến thức, tài liệu và kinh nghiệm làm lab với nhau. Tôi cùng các bạn trong nhóm FCAJ tham gia sự kiện và watch party, và thực tập sinh được tôn trọng, lắng nghe như một phần của cộng đồng.

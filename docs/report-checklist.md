@@ -8,7 +8,7 @@ Nguồn đối chiếu: quy định FCAJ do người dùng cung cấp ngày 05/1
 - [x] Ảnh cá nhân (static/images/avatar.jpg).
 - [x] Mã lớp: FCAJ - FPT - Season 4 (trường Class / Lớp ở trang chủ).
 - [ ] Ngày cần mộc; tính hạn nộp workshop trước ngày đó 15 ngày.
-- [ ] Đề tài cá nhân, đối tượng sử dụng, phạm vi và ít nhất 3 dịch vụ AWS phù hợp.
+- [x] Đề tài: workshop nhóm SEAL Hackathon Management System (vai trò Backend Developer); Proposal và Workshop lấy từ repo trưởng nhóm với sự đồng ý của trưởng nhóm.
 - [ ] Nhật ký đã thực hiện, các bài đăng và sự kiện có minh chứng.
 
 ## Đối chiếu theo mục báo cáo
@@ -20,15 +20,15 @@ Nguồn đối chiếu: quy định FCAJ do người dùng cung cấp ngày 05/1
 | Đề xuất | content/2-Proposal | Bài toán, mục tiêu/phạm vi, sơ đồ, timeline, COST, rủi ro và giảm thiểu |
 | Tối thiểu 3 blog | content/3-BlogsPosted | Bài viết gốc, ngày đăng, link AWS Study Group, nguồn tham khảo, bản vi/en |
 | Tối thiểu 3 sự kiện | content/4-EventParticipated | Tên, thời gian, địa điểm, vai trò, thu hoạch, đóng góp, ảnh check-in rõ mặt hợp lệ |
-| Tổng quan / prerequisites | content/5-Workshop/5.1-Workshop-overview và 5.2-Prerequisites | Mục tiêu đo được, tài khoản, Region, quyền, công cụ và phiên bản |
+| Tổng quan / prerequisites | content/5-Workshop/5.1-Overview và 5.2-Prerequisites | Mục tiêu đo được, tài khoản, Region, quyền, công cụ và phiên bản |
 | Kiến trúc / data flow | content/5-Workshop/5.3-Architecture | Tự thiết kế, icon AWS chính thức, giải thích lựa chọn dịch vụ, luồng dữ liệu, Well-Architected |
 | Bảo mật | Kiến trúc và triển khai | Least privilege, quản lý secrets, giới hạn public phù hợp; không hard-code credentials |
-| Hướng dẫn tái lập | content/5-Workshop/5.4-Implementation | Từng bước, câu lệnh và code block đúng ngôn ngữ, tệp triển khai, screenshot có chú thích, bản mã nguồn đã kiểm thử |
-| Kiểm thử / giám sát | content/5-Workshop/5.5-Testing | Test luồng đúng và lỗi, actual vs expected, logs, metrics, alarms/alerts có bằng chứng |
-| COST bắt buộc | content/5-Workshop/5.6-Cost và proposal | AWS Pricing Calculator, Region, ngày, tải, chi phí chi tiết, tệp xuất, tối ưu và ngân sách |
-| Clean-up | content/5-Workshop/5.7-Cleanup | Thứ tự xóa, xử lý dữ liệu và tài nguyên phụ trợ, kiểm tra sau dọn |
-| Demo sản phẩm bắt buộc | content/5-Workshop/5.8-Demo | Live demo, video thực tế hoặc production; phiên bản, kịch bản và cách truy cập |
-| Tự chủ / troubleshooting | content/5-Workshop/5.9-Reflection | Phần tự làm, tùy biến, lỗi thực tế và cách xử lý, bài học, hướng phát triển |
+| Hướng dẫn tái lập | content/5-Workshop/5.4-Network-Data → 5.9-CICD | Từng bước, câu lệnh và code block đúng ngôn ngữ, tệp triển khai, screenshot có chú thích, bản mã nguồn đã kiểm thử |
+| Kiểm thử / giám sát | content/5-Workshop/5.10-Testing-Validation | Test luồng đúng và lỗi, actual vs expected, logs, metrics, alarms/alerts có bằng chứng |
+| COST bắt buộc | content/5-Workshop/5.11-Cost và proposal | AWS Pricing Calculator, Region, ngày, tải, chi phí chi tiết, tệp xuất, tối ưu và ngân sách |
+| Clean-up | content/5-Workshop/5.13-Cleanup | Thứ tự xóa, xử lý dữ liệu và tài nguyên phụ trợ, kiểm tra sau dọn |
+| Demo sản phẩm bắt buộc | content/5-Workshop/5.14-Demo | Live demo, video thực tế hoặc production; phiên bản, kịch bản và cách truy cập |
+| Tự chủ / troubleshooting | content/5-Workshop/5.12-Troubleshooting | Phần tự làm, tùy biến, lỗi thực tế và cách xử lý, bài học, hướng phát triển |
 | Tự đánh giá | content/6-Self-evaluation | Tốt/Khá/Trung bình từng tiêu chí, nhận xét và dẫn chứng |
 | Góp ý | content/7-Feedback | Cảm nhận, hài lòng, điểm cải thiện, đề xuất, giới thiệu bạn bè và lý do |
 | Song ngữ / trình bày | Tất cả các cặp trang | Đủ vi/en, thuật ngữ nhất quán, hình rõ/chú thích/nguồn, mục lục và navigation, không còn nội dung mẫu của người khác |

@@ -7,7 +7,7 @@ pre: "<b>6. </b>"
 ---
 
 Trong suốt thời gian thực tập tại **Công ty TNHH Amazon Web Services Viet Nam** (chương trình First Cloud AI Journey Workforce Bootcamp) từ **14/09/2026** đến **14/12/2026**, tôi đã có cơ hội học hỏi, rèn luyện và áp dụng kiến thức đã học ở trường vào môi trường làm việc thực tế.  
-Tôi đã tham gia **thực hành các lab AWS từ Module 01 đến Module 07, viết 3 blog kỹ thuật đăng trên AWS Study Group, tham dự các sự kiện cộng đồng và chuẩn bị workshop cá nhân**, qua đó cải thiện kỹ năng **hạ tầng AWS (VPC, EC2, S3 và kết nối hybrid), bảo mật và IAM, dữ liệu và phân tích (RDS, DMS, DynamoDB, Glue, Athena và QuickSight), viết tài liệu và báo cáo kỹ thuật**.
+Tôi đã tham gia **thực hành các lab AWS từ Module 01 đến Module 07, viết 3 blog kỹ thuật đăng trên AWS Study Group, tham dự các sự kiện cộng đồng và làm workshop nhóm SEAL Hackathon Management System với vai trò Backend Developer**, qua đó cải thiện kỹ năng **hạ tầng AWS (VPC, EC2, S3 và kết nối hybrid), bảo mật và IAM, dữ liệu và phân tích (RDS, DMS, DynamoDB, Glue, Athena và QuickSight), viết tài liệu và báo cáo kỹ thuật**.
 
 Về tác phong, tôi hoàn thành công việc đúng hạn, tự học theo lộ trình và chủ động hỏi mentor cũng như các bạn trong nhóm khi gặp khó khăn.
 

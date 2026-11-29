@@ -20,7 +20,7 @@ The program is mostly self-directed, and there is no fixed step-by-step roadmap,
 Cloud computing is fairly new compared with what I study in Software Engineering, but it is very useful for my career direction. Learning how applications run on AWS infrastructure helps me see the whole picture, from writing code to deploying and operating it.
 
 **4. Learning & Skill Development Opportunities**  
-The structured hands-on labs from Module 01 to Module 07 let me practice on a real AWS account. The events gave me the chance to hear from industry practitioners, writing technical blogs trained me to read AWS documentation and explain it to others, and preparing my own workshop pushed me to design, deploy, and estimate costs for a complete solution.
+The structured hands-on labs from Module 01 to Module 07 let me practice on a real AWS account. The events gave me the chance to hear from industry practitioners, writing technical blogs trained me to read AWS documentation and explain it to others, and working on the team workshop pushed me to design the architecture, deploy, and estimate costs for a complete solution with my teammates.
 
 **5. Company Culture & Team Spirit**  
 People openly share knowledge, materials, and lab experience with each other. I attended events and the watch party together with my FCAJ teammates, and interns are respected and listened to as part of the community.
