@@ -18,7 +18,7 @@ pre: "<b>4.2. </b>"
 
 &emsp; **Hình thức:** Tham dự watch party tại TP.HCM, theo dõi các phiên được phát từ sự kiện chính ở Hà Nội
 
-&emsp; **Vai trò:** Người tham dự
+&emsp; **Vai trò trong sự kiện:** Người tham dự
 
 &emsp; **Trang sự kiện:** [AWS Cloud and AI Day Hanoi](https://aws.amazon.com/vi/events/cloud-day-hanoi/)
 

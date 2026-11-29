@@ -18,7 +18,7 @@ pre: "<b>4.4. </b>"
 
 &emsp; **Hình thức:** Tham dự trực tiếp
 
-&emsp; **Vai trò:** Người tham dự
+&emsp; **Vai trò trong sự kiện:** Người tham dự
 
 &emsp; **Trang sự kiện:** [FCAJ Community Day trên Luma](https://luma.com/1izeyind)
 

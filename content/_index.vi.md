@@ -11,7 +11,7 @@ chapter: false
 
 &emsp; **Số điện thoại:** 0934826005
 
-&emsp; **Email:** [nguyenlekhanh2608@gmail.com](mailto:nguyenlekhanh2608@gmail.com)
+&emsp; **Email:** nguyenlekhanh2608@gmail.com
 
 &emsp; **Trường:** Đại học FPT
 

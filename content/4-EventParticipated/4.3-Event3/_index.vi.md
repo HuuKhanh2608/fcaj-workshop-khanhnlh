@@ -18,7 +18,7 @@ pre: "<b>4.3. </b>"
 
 &emsp; **Hình thức:** Tham dự trực tiếp
 
-&emsp; **Vai trò:** Người tham dự
+&emsp; **Vai trò trong sự kiện:** Người tham dự
 
 Chỉ vài ngày trước, tôi còn theo dõi phần keynote của Dr. Werner Vogels qua màn hình tại watch party AWS Cloud & AI Day Hanoi. Đến ngày 02/10, tôi có cơ hội trực tiếp lắng nghe ông trong buổi Fireside Chat tại văn phòng AWS ở TP.HCM. Với một người đang học Cloud và bắt đầu kỳ thực tập như tôi, được gặp CTO của Amazon là một niềm vinh dự và một kỷ niệm rất đáng nhớ.
 

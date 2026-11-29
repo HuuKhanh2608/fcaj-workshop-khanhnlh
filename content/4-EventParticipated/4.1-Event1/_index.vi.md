@@ -16,7 +16,7 @@ pre: "<b>4.1. </b>"
 
 &emsp; **Địa điểm:** Bitexco Financial Tower, Thành phố Hồ Chí Minh
 
-&emsp; **Vai trò:** Người tham dự
+&emsp; **Vai trò trong sự kiện:** Người tham dự
 
 &emsp; **Trang sự kiện:** [Buildrathon Kickoff trên Luma](https://luma.com/8fe9vvps)
 

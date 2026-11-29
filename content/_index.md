@@ -12,7 +12,7 @@ chapter: false
 
 &emsp; **Phone Number:** 0934826005
 
-&emsp; **Email:** [nguyenlekhanh2608@gmail.com](mailto:nguyenlekhanh2608@gmail.com)
+&emsp; **Email:** nguyenlekhanh2608@gmail.com
 
 &emsp; **University:** FPT University
 

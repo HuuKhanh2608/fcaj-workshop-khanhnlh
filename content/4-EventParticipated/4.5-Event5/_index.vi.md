@@ -18,7 +18,7 @@ pre: "<b>4.5. </b>"
 
 &emsp; **Hình thức:** Tham dự trực tiếp
 
-&emsp; **Vai trò:** Người tham dự
+&emsp; **Vai trò trong sự kiện:** Người tham dự
 
 AWSxFPTU Cloud Mastery 1 là buổi workshop dành cho sinh viên Đại học FPT, xoay quanh câu hỏi: làm thế nào để đưa một ứng dụng AI từ bản prototype lên môi trường production của doanh nghiệp một cách an toàn, ổn định và mở rộng được. Nội dung đi từ các nguyên tắc chung đến Amazon Bedrock AgentCore và kết thúc bằng phần demo kiến trúc thực tế. Sự kiện diễn ra vào cuối tuần 9, ngay sau khi tôi bắt đầu thu hẹp đề tài và phác thảo kiến trúc workshop cá nhân, nên đây là dịp tốt để đối chiếu hướng đi của mình.
 

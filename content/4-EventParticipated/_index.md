@@ -8,7 +8,7 @@ pre: "<b>4. </b>"
 
 During my internship, I attend events to learn about AWS, Cloud, and AI, connect with the community, and hear from industry practitioners. Each report below records the topics that interested me, my reflections, and photos from my attendance.
 
-This report now documents **5 events**, with personal reflections and attendance photos.
+This report documents **5 events**, with personal reflections and attendance photos.
 
 ### [Event 1](4.1-Event1/)
 
