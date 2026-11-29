@@ -25,7 +25,7 @@ pre: "<b>1.4. </b>"
 
 * Hiểu được các kiến thức sau:
   * Route 53 Resolver: outbound endpoint và rule chuyển tiếp gửi truy vấn từ AWS tới DNS on-premises, còn inbound endpoint cho phép máy chủ on-premises truy vấn tên miền trên AWS
-  * EC2: các dòng instance được tối ưu cho tính toán, bộ nhớ hoặc lưu trữ; AMI là mẫu khởi tạo kèm snapshot của các volume
+  * EC2: các dòng instance được tối ưu cho tính toán, bộ nhớ hoặc lưu trữ; AMI là image dùng để khởi tạo instance, kèm snapshot của các volume
   * Lưu trữ cho EC2: EBS tồn tại độc lập với instance, còn dữ liệu instance store mất khi instance dừng
   * User data chạy script ở lần khởi động đầu, instance metadata cung cấp thông tin như instance ID và thông tin xác thực của IAM role
   * AWS Backup: backup plan quy định lịch chạy và thời gian lưu giữ, mỗi lần chạy tạo một recovery point trong backup vault

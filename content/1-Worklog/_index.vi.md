@@ -28,6 +28,6 @@ Worklog này ghi lại những gì tôi đã học và thực hiện trong kỳ 
 
 **Tuần 10:** [IAM role và IMDSv2 cho Blog 2, cập nhật báo cáo, lập kế hoạch yêu cầu và thiết kế workshop](1.10-Week10/)
 
-**Tuần 11:** [Tính sẵn sàng cao của Amazon RDS cho Blog 3, chuẩn hóa theo template, lập kế hoạch chi phí, kiểm thử và giám sát workshop](1.11-Week11/)
+**Tuần 11:** [Tính sẵn sàng cao của Amazon RDS cho Blog 3, kiến trúc AWS v3 của nhóm và chuẩn hóa theo template](1.11-Week11/)
 
-**Tuần 12:** [Chờ cập nhật](1.12-Week12/)
+**Tuần 12:** [Đưa workshop nhóm vào báo cáo và nộp worklog](1.12-Week12/)

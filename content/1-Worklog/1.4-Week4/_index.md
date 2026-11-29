@@ -25,7 +25,7 @@ pre: "<b>1.4. </b>"
 
 * Understood the following concepts:
   * Route 53 Resolver: outbound endpoints and forwarding rules send queries from AWS to on-premises DNS, while inbound endpoints let on-premises servers query names in AWS
-  * EC2: instance families are optimized for compute, memory, or storage; an AMI is a launch template that includes the snapshots of its volumes
+  * EC2: instance families are optimized for compute, memory, or storage; an AMI is the image an instance is launched from and includes snapshots of its volumes
   * Storage for EC2: EBS volumes persist independently of the instance, while instance store data is lost when the instance stops
   * User data runs scripts at first boot, and instance metadata exposes details such as the instance ID and IAM role credentials
   * AWS Backup: a backup plan defines the schedule and retention, and every run creates a recovery point in a backup vault

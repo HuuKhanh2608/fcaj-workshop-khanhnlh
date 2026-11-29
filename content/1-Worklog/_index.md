@@ -28,6 +28,6 @@ This worklog records what I learned and worked on during my three-month FCAJ int
 
 **Week 10:** [IAM roles and IMDSv2 for Blog 2, report updates, and workshop requirements and design planning](1.10-Week10/)
 
-**Week 11:** [Amazon RDS high availability for Blog 3, template alignment, and workshop cost, testing, and monitoring planning](1.11-Week11/)
+**Week 11:** [Amazon RDS high availability for Blog 3, the team's AWS v3 architecture, and template alignment](1.11-Week11/)
 
-**Week 12:** [To be updated](1.12-Week12/)
+**Week 12:** [Bringing the team workshop into the report and submitting the worklog](1.12-Week12/)
